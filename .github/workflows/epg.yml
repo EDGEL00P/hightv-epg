@@ -1,0 +1,54 @@
+name: EPG
+
+on:
+  schedule:
+    # Twice daily (00:17 and 12:17 UTC) — matches the asb guide refresh cadence.
+    - cron: "17 */12 * * *"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "README.md"
+      - "dist/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build + publish guide
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Build exact-match guide
+        env:
+          XTREAM_SERVER: ${{ secrets.XTREAM_SERVER }}
+          XTREAM_USER: ${{ secrets.XTREAM_USER }}
+          XTREAM_PASS: ${{ secrets.XTREAM_PASS }}
+        run: |
+          python3 --version
+          python3 epg/build.py
+
+      - name: Publish release assets (epg-latest)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view epg-latest >/dev/null 2>&1; then
+            gh release edit epg-latest \
+              --title "EPG (latest)" \
+              --notes "Exact-match XMLTV guide for the HighTV Xtream panel. Updated $(date -u +%FT%TZ). Assets: guide.xml.gz, covered.json, stats.json." >/dev/null
+          else
+            gh release create epg-latest \
+              --title "EPG (latest)" \
+              --notes "Exact-match XMLTV guide for the HighTV Xtream panel. Assets: guide.xml.gz, covered.json, stats.json." \
+              --latest=false
+          fi
+          gh release upload epg-latest dist/guide.xml.gz dist/covered.json dist/stats.json --clobber
+          gh release view epg-latest --json assets --jq '.assets[] | "\(.name) \(.size) bytes"'

@@ -1,0 +1,11 @@
+{
+  "name": "hightv-epg",
+  "private": true,
+  "description": "Exact-match XMLTV guide for the HighTV launcher (GitHub Actions generator + Cloudflare Worker cache)",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
