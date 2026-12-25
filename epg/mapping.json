@@ -131,6 +131,10 @@
 "c": "BBC1.uk",
 "s": "asb"
 },
+"BBC1Yorkshire.uk": {
+"c": "BBC.One.Yorks.HD.uk",
+"s": "UK1"
+},
 "BBC2.uk": {
 "c": "BBC2.uk",
 "s": "asb"
@@ -163,6 +167,10 @@
 "c": "BBCOneNorthWest.uk",
 "s": "asb"
 },
+"BBCOneScotland.uk": {
+"c": "BBC.One.ScotHD.uk",
+"s": "UK1"
+},
 "BBCOneSouthEast.uk": {
 "c": "BBCOneSouthEast.uk",
 "s": "asb"
@@ -186,6 +194,10 @@
 "BBCWorld.ca": {
 "c": "BBCWorld.ca",
 "s": "asb"
+},
+"BBCWorldNews.uk": {
+"c": "BBC.WORLD.NEWS.at",
+"s": "AT1"
 },
 "BET.us": {
 "c": "BET.us",
@@ -575,6 +587,10 @@
 "c": "CrimeInvestigation.ca",
 "s": "asb"
 },
+"CrimeInvestigation.us": {
+"c": "Crime.and.Investigation.Network.HD.us2",
+"s": "US2"
+},
 "Dave.uk": {
 "c": "Dave.uk",
 "s": "asb"
@@ -790,6 +806,18 @@
 "FoxSports2.us": {
 "c": "FoxSports2.us",
 "s": "asb"
+},
+"FoxSports3.au": {
+"c": "FoxSports503.au",
+"s": "AU1"
+},
+"FoxSports5.au": {
+"c": "FoxSports505.au",
+"s": "AU1"
+},
+"FoxSports6.au": {
+"c": "FoxSports506.au",
+"s": "AU1"
 },
 "FoxSportsNews.au": {
 "c": "FoxSportsNews.au",
@@ -1099,6 +1127,10 @@
 "c": "KLRT.us",
 "s": "asb"
 },
+"KMAX.us": {
+"c": "KMAX-DT.us_locals1",
+"s": "US_LOCALS1"
+},
 "KMGH.us": {
 "c": "KMGH.us",
 "s": "asb"
@@ -1191,6 +1223,10 @@
 "c": "KSTU.us",
 "s": "asb"
 },
+"KSTW.us": {
+"c": "KSTW-DT.us_locals1",
+"s": "US_LOCALS1"
+},
 "KTHV.us": {
 "c": "KTHV.us",
 "s": "asb"
@@ -1254,6 +1290,10 @@
 "Logo.us": {
 "c": "Logo.us",
 "s": "asb"
+},
+"LoveWorld.us": {
+"c": "LoveWorld.HD.uk",
+"s": "UK1"
 },
 "MLBNetwork.us": {
 "c": "MLBNetwork.us",
@@ -1514,6 +1554,10 @@
 "ParamountNetwork.us": {
 "c": "ParamountNetwork.us",
 "s": "asb"
+},
+"PixLTV.us": {
+"c": "PixL.us2",
+"s": "US2"
 },
 "Pop.uk": {
 "c": "Pop.uk",
@@ -1827,6 +1871,10 @@
 "c": "Sky.Sport.Select.nz",
 "s": "NZ1"
 },
+"SkySportsAction.uk": {
+"c": "Sky.Sports.Action.HD.ie",
+"s": "IE1"
+},
 "SkySportsArena.uk": {
 "c": "SkySportsArena.uk",
 "s": "asb"
@@ -1866,6 +1914,10 @@
 "SkySportsRacing.uk": {
 "c": "SkySportsRacing.uk",
 "s": "asb"
+},
+"SkySportsTennis.uk": {
+"c": "Sky.Sports.Tennis.HD.ie",
+"s": "IE1"
 },
 "SkyWitness.uk": {
 "c": "SkyWitness.uk",
@@ -2207,6 +2259,10 @@
 "c": "WALA.us",
 "s": "asb"
 },
+"WANF.us": {
+"c": "WANF-DT.us_locals1",
+"s": "US_LOCALS1"
+},
 "WBFS.us": {
 "c": "WBFS.us",
 "s": "asb"
@@ -2399,6 +2455,10 @@
 "c": "WPRI.us",
 "s": "asb"
 },
+"WPSG.us": {
+"c": "WPSG-DT.us_locals1",
+"s": "US_LOCALS1"
+},
 "WQRF.us": {
 "c": "WQRF.us",
 "s": "asb"
@@ -2418,6 +2478,10 @@
 "WSCV.us": {
 "c": "WSCV.us",
 "s": "asb"
+},
+"WSFL.us": {
+"c": "WSFL-DT.us_locals1",
+"s": "US_LOCALS1"
 },
 "WSYM.us": {
 "c": "WSYM.us",
@@ -2571,9 +2635,17 @@
 "c": "animalplanet.us",
 "s": "asb"
 },
+"attheraces.uk": {
+"c": "Sky.Sports.Racing.HD.ie",
+"s": "IE1"
+},
 "bbc1.uk": {
 "c": "bbc1.uk",
 "s": "asb"
+},
+"bbcworldnewsnorthamerica.us": {
+"c": "BBC.WORLD.NEWS.at",
+"s": "AT1"
 },
 "beINSports1.au": {
 "c": "beINSports1.au",
@@ -2883,6 +2955,10 @@
 "c": "Sky.Sport.9.nz",
 "s": "NZ1"
 },
+"skysportsaction.uk": {
+"c": "Sky.Sports.Action.HD.ie",
+"s": "IE1"
+},
 "skysportscricket.uk": {
 "c": "skysportscricket.uk",
 "s": "asb"
@@ -2911,6 +2987,10 @@
 "c": "skysportsnews.uk",
 "s": "asb"
 },
+"skysportsplus.uk": {
+"c": "Sky.Sports.Plus.HD.ie",
+"s": "IE1"
+},
 "skysportspremiereleague.uk": {
 "c": "skysportspremiereleague.uk",
 "s": "asb"
@@ -2918,6 +2998,10 @@
 "skysportsracing.uk": {
 "c": "skysportsracing.uk",
 "s": "asb"
+},
+"skysportstennis.uk": {
+"c": "Sky.Sports.Tennis.HD.ie",
+"s": "IE1"
 },
 "skythriller.uk": {
 "c": "Sky.Thriller.HD.uk",
